@@ -128,10 +128,7 @@ section{padding:96px 0}
 .lang{display:flex;align-items:center;gap:14px 32px;flex-wrap:wrap}
 .lt b{display:block;font-size:17px;font-weight:600;line-height:1.3}
 .lt span{display:block;font-size:14px;color:var(--mut)}
-.lv{display:flex;gap:4px;list-style:none;margin:0;padding:0}
-.lv li{width:50px;height:36px;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;letter-spacing:.06em}
-.lv li:nth-child(-n+4){background:var(--ink);color:var(--bg)}
-.lv li.on{background:var(--li);color:var(--ink);font-weight:600}
+.c1{display:flex;align-items:center;justify-content:center;width:64px;height:44px;background:var(--li);border:1px solid var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:26px;color:var(--ink)}
 .areas{border-bottom:1px solid var(--line)}
 .area{display:grid;grid-template-columns:230px 1fr;gap:10px 24px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
 .an{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:24px;line-height:1.1;color:var(--ink)}
@@ -167,7 +164,7 @@ section{padding:96px 0}
 <li class="o"><span class="yr">2026</span><b>Azafata de eventos</b><span class="p">Atención y orientación a los asistentes, comunicación y trabajo en equipo</span><span class="tag">Experiencia</span></li>
 </ul>
 <h3 class="sk">Idiomas</h3>
-<div class="lang"><div class="lt"><b>Inglés</b><span>Nivel C1 · Cambridge</span></div><ol class="lv" aria-label="Nivel de inglés: C1 en una escala de A1 a C2"><li>A1</li><li>A2</li><li>B1</li><li>B2</li><li class="on">C1</li><li>C2</li></ol></div>
+<div class="lang"><span class="c1" aria-hidden="true">C1</span><div class="lt"><b>Inglés</b><span>Nivel C1 · Cambridge</span></div></div>
 <h3 class="sk">Conocimientos técnicos</h3>
 <div class="areas">
 <div class="area"><div class="an">Programación y análisis<small>Python y librerías de datos</small></div><ul class="sq"><li class="d">Python</li><li class="d">Pandas</li><li class="d">NumPy</li><li class="d">scikit-learn</li><li class="d">BeautifulSoup</li></ul></div>
@@ -217,8 +214,7 @@ section{padding:96px 0}
 </article>
 </div></section>
 
-<style>.contact h2{color:#1E1218}
-.contact h2,.vid h2{font-weight:700}
+<style>.contact h2,.vid h2{color:#1E1218}
 .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cbox{display:block;background:transparent;border:1px solid var(--line);border-radius:0;padding:26px;text-decoration:none;transition:border-color .15s,background .15s}
 .cbox:hover{border-color:var(--li);background:rgba(248,240,216,.06)}
